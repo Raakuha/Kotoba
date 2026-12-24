@@ -132,3 +132,39 @@ code {
   color: #d33;
   font-size: 14px;
 }
+rt {
+  font-size: 0.55em;
+}
+
+.flashcard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 420px;
+  min-height: 400px;
+  margin: 16px auto;
+  padding: 24px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.flashcard-word {
+  font-size: 40px;
+}
+
+.flashcard-nav {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.flashcard rt {
+  position: relative;
+  top: -10px;
+}

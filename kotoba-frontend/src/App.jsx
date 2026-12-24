@@ -36,7 +36,7 @@ function App() {
           <Route path="/words/new" element={<WordFormPage key="new" />} />
           <Route path="/words/:id" element={<WordDetailPage showFurigana ={showFurigana}/>} />
           <Route path="/words/:id/edit" element={<WordFormPage key="edit" />} />
-          <Route path="/flashcard" element={<FlashcardPage />} />
+          <Route path="/flashcard" element={<FlashcardPage show={showFurigana} />} />
           <Route path="*" element={<p>Halaman nggak ditemukan.</p>} />
         </Routes>
       </main>
