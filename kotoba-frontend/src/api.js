@@ -4,7 +4,7 @@ export function getWords(params = {}) {
 
     const query = new URLSearchParams(params).toString() 
     return fetch(`${API_URL}/words?${query}`).then((response) => response.json())
-//   return fetch(`${API_URL}/words`).then((response) => response.json());
+//   return fetch(`${API_URL}/words`).then((response) => response.json()); ini yang ambil semuaaaa, jaid kita bikin yang filter
 }
 
 export function getWord(id){

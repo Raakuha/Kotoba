@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { getWords } from '../api.js';
-
-function WordListPage() {
+import Furigana from '../components/Furigana.jsx'
+function WordListPage({showFurigana}) {
   const [words, setWords] = useState([]);
   const [q, setQ] = useState('')
   const [level, setLevel] = useState('')
@@ -34,7 +34,7 @@ function WordListPage() {
         {words.map((word) => (
           <li key={word.id}>
             <Link to={`/words/${word.id}`}>
-              {word.word} ({word.reading}) — {word.meaning}
+              <Furigana word = {word.word} reading = {word.reading} show={showFurigana}></Furigana> — {word.meaning}
             </Link>
           </li>
         ))}

@@ -1,9 +1,9 @@
 import { Link, useParams, useNavigate } from 'react-router';
 import { useEffect, useState } from 'react';
 import { getWord, deleteWord } from '../api';
+import Furigana from '../components/Furigana';
 
-
-function WordDetailPage() {
+function WordDetailPage({showFurigana}) {
   const { id } = useParams();
   const[word, setWord] = useState(null);
   const[loading, setLoading] = useState(true);
@@ -41,7 +41,7 @@ function WordDetailPage() {
 
   return (
     <section className="word-detail">
-      <h2>{word.word}</h2>
+      <h2><Furigana word={word.word} reading={word.reading} show={showFurigana}></Furigana></h2> 
       <p className="reading">{word.reading}</p>
 
       <dl>
