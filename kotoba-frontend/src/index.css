@@ -109,3 +109,26 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.word-form {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.error {
+  color: #d33;
+  font-size: 14px;
+}
