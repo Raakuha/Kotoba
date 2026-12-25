@@ -56,7 +56,7 @@ function FlashcardPage({show}) {
               <div className="flashcard-nav">
                 <button type="button" onClick={() => gotoIndex(index - 1)} disabled={index === 0}>Sebelumnya</button>
                 <button type="button" onClick={() => gotoIndex(index + 1)} disabled={index === cards.length - 1}>Sesudahnya</button>
-                {/* Berikutnya: bentuknya sama, tinggal ganti isi dua titik-titiknya */}
+               
               </div>
         </>}
        
